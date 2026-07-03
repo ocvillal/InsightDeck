@@ -1,0 +1,160 @@
+{
+  "company_name": "Tesla",
+  "slides": [
+      {
+          "title": "Tesla",
+          "description": ""
+      },
+      {
+          "title": "Market Opportunity",
+          "description": "",
+          "bullet_points": [
+              "Tesla's production targets (363k vehicles) and delivery numbers (337k) indicate significant market penetration ambitions, supported by global manufacturing footprint across Fremont, Shanghai, Berlin-Brandenburg, Texas, and Nevada.",
+              "Tesla holds a dominant share in the sedan EV segment due to 337,000 Model 3/Y deliveries, but precise market share figures are unavailable."
+          ]
+      },
+      {
+          "title": "Revenue Breakdown",
+          "description": "",
+          "bullet_points": [
+              "Increased demand for credits in North America, driven by other manufacturers scaling back EV plans, is a significant revenue driver, suggesting a strong focus on this region.",
+              "Tesla\u2019s Automotive Leasing revenue totals $447 million in 2024 and $476 million in 2025, representing a recurring component, though FSD and Insurance details are not disclosed."
+          ],
+          "bar_graph": {
+              "buckets": [
+                  "2024 (USD Millions)",
+                  "2025 (USD Millions)"
+              ],
+              "Y": [
+                  713,
+                  1086
+              ],
+              "description": "Revenue increase of $713 million for energy generation and storage between 2024 and 2025."
+          },
+          "table": {
+              "headers": [
+                  "Metric",
+                  "Q1 2024",
+                  "Q1 2025"
+              ],
+              "rows": [
+                  [
+                      "Total Automotive Revenue",
+                      "$17.378B",
+                      "$13.967B"
+                  ],
+                  [
+                      "Automotive & Services and Other Segment Revenue",
+                      "$19.666B",
+                      "$16.605B"
+                  ],
+                  [
+                      "Combined Model 3 & Model Y Sales",
+                      "$16.460B",
+                      "$12.925B"
+                  ]
+              ]
+          }
+      },
+      {
+          "title": "CyberTruck Revenue",
+          "description": "",
+          "table": {
+              "headers": [
+                  "Revenue (Millions)",
+                  "2025",
+                  "2024"
+              ],
+              "rows": [
+                  [
+                      "United States",
+                      "$10,333",
+                      "$9,762"
+                  ],
+                  [
+                      "China",
+                      "$4,303",
+                      "$4,592"
+                  ],
+                  [
+                      "Other international",
+                      "$4,699",
+                      "$6,947"
+                  ],
+                  [
+                      "Total",
+                      "$19,335",
+                      "$21,301"
+                  ]
+              ]
+          }
+      },
+      {
+          "title": "Growth and Improvements",
+          "description": "",
+          "table": {
+              "headers": [
+                  "Metric",
+                  "Q1 2024",
+                  "Q1 2025"
+              ],
+              "rows": [
+                  [
+                      "Automotive Sales Revenue",
+                      "$19.637 billion",
+                      "$16.102 billion"
+                  ],
+                  [
+                      "Services & Other Revenue",
+                      "$8.348 billion",
+                      "$11.399 billion"
+                  ],
+                  [
+                      "Regulatory Credits Revenue",
+                      "$153 million",
+                      "$233 million"
+                  ]
+              ]
+          }
+      },
+      {
+          "title": "Investment Opportunity",
+          "description": "",
+          "bar_graph": {
+              "buckets": [
+                  "2024 Revenue",
+                  "2025 Revenue"
+              ],
+              "Y": [
+                  21301,
+                  19335
+              ],
+              "description": "Revenue comparison between 2024 and 2025."
+          },
+          "table": {
+              "headers": [
+                  "Revenue Driver",
+                  "March 31, 2025 Revenue",
+                  "Change from Prior Year"
+              ],
+              "rows": [
+                  [
+                      "Automotive Sales",
+                      "$14.97 Billion",
+                      "-$1.97 Billion"
+                  ],
+                  [
+                      "Energy Generation and Storage",
+                      "$2.73 Billion",
+                      "+$1.1 Billion"
+                  ],
+                  [
+                      "Services and Other",
+                      "$2.638 Billion",
+                      "+$1.0 Billion"
+                  ]
+              ]
+          }
+      }
+  ]
+}

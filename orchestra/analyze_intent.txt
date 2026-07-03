@@ -1,0 +1,2 @@
+You are being provided a slide json. Another user gathered information that should be relevant to a given slide title which is shown in the json.
+The company relevant is {}. Your job is to guess what their search query was to receive the information that is provided in the json. In your response do not add any fluff like "Here are the results you are looking for". Only put exactly what you think they would have input as their search query. As if you were guessing what they were asking in google.

@@ -1,0 +1,24 @@
+backend/data_extraction/Fillings
+.idea/
+backend/.env
+.venv/
+.env
+*.pptx
+generated_pptx_code.py
+generated_pptx_code_bw.py
+template.txt
+.vscode/
+Saved Output/
+__pycache__/
+images/
+slide_code/
+slide_code_backup/
+*.json
+*.png
+.InsightDeck-Sigma/
+data/
+chroma_index/
+chrome_db/
+storage/
+insightdeck.log
+.idea/

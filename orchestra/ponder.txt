@@ -1,0 +1,21 @@
+Analyze current state and recommend next action:
+
+State:
+- Steps: {steps}
+- Tools used: {tool_call_history}
+- Last critique: {lc} 
+- Last critique generated during step {lc_step}
+- Progress: {percent_complete}%
+
+Key outputs:
+What should be our next few steps in the process given our tool history? 
+(If we've called complete_critique recently, we should use parser_tool for example. If we've repeatedly tried to call generate_presentation but with no changes,
+then we need to perform a different tool call that's not generate_presentation since the system won't allow it.)
+
+Recommendation Rules:
+- < 50% complete: Gather more info
+- 50-80% complete: Refine content
+- > 80% complete: Consider final generation
+- If stuck: Try different approach
+
+Provide brief analysis and clear next step.

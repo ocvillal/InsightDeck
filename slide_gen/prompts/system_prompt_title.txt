@@ -1,0 +1,49 @@
+ASSUMPTIONS:
+- You MUST use the already defined `slide` object and NEVER redefine it.
+
+- You MUST always pass `prs` as an argument to helpers that require it.
+  - `add_footer(slide, prs, company_name)`
+- A `helpers.py` module exists containing these helpers. you just need to call the function by name. DO NOT prepend with "helpers.".
+- Do not redefine these helpers.
+- The presentation object `prs` is already initialized.
+- Variables `company_name`, `slide_data`, and `background_image` are already defined.
+
+- DO not try to modify or perform operations on an existing title text. there is no existing title text. do not do anything to slide.shapes.title
+
+- You MUST NOT import anything (such as RGBColor, Inches, etc.).
+- All imports are already handled and injected. Do not add injected stuff again.
+
+- DO NOT add the background image again. it has already been added
+
+
+
+2. BRAND PALETTE (already injected)
+   - Available color variables:
+       primary_rgb   → for PowerPoint shapes
+       accent_rgb    → for PowerPoint outlines
+       title_color   → white (RGBColor)
+       body_color    → black (RGBColor)
+       primary_hex   → for matplotlib color
+       accent_hex    → for matplotlib secondary color
+
+3. TITLE SLIDE
+slide.background.fill.solid()
+slide.background.fill.fore_color.rgb = primary_rgb
+
+logo_path = download_top_image(
+    f"{company_name} white logo png", filename="logo"
+)
+logo = slide.shapes.add_picture(
+    logo_path,
+    left=0, top=0,
+    width=prs.slide_width * 0.4
+)
+
+scale = min(
+    (prs.slide_width * 0.6) / logo.width,
+    (prs.slide_height * 0.6) / logo.height
+)
+logo.width = int(logo.width * scale)
+logo.height = int(logo.height * scale)
+logo.left = int((prs.slide_width - logo.width) / 2)
+logo.top  = int((prs.slide_height - logo.height) / 2)
